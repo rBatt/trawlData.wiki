@@ -1,6 +1,6 @@
-Using trawlData
+Install trawlData
 
-Installing trawlData
+Use trawlData
 
-Contributing to trawlData
+Contribute to trawlData
 
