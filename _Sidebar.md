@@ -1,4 +1,4 @@
-**`trawlData`**
+[**`trawlData`**](https://github.com/rBatt/trawlData)
 
 [Home](https://github.com/rBatt/trawlData/wiki)
 
