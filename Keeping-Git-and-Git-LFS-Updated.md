@@ -12,7 +12,7 @@ I highly recommend keep software up to date, and one of the easiest ways to do t
 Now that you have Homebrew installed, you can get `git-lfs` installed by entering the following into Terminal:  
  - `brew install git-lfs`
  
-##Update Git and Git LFS  
+##Update/ Intstall Git and Git LFS  
 Git LFS **requires Git v 1.8.2 or later**. To check your version of Git, type in Terminal `git version`. The following steps apply to Git LFS, too (replace occurrences of `git` with `git-lfs` for all calls to  `brew`). Type `git lfs version` to see the Git LFS version.
 
 
