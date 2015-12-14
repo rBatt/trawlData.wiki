@@ -1,8 +1,9 @@
-[`trawlData` Home](https://github.com/rBatt/trawlData/wiki)
+**`trawlData`**
+[Home](https://github.com/rBatt/trawlData/wiki)
 
-[Install `trawlData`](https://github.com/rBatt/trawlData/wiki/Install-trawlData)
+[Install](https://github.com/rBatt/trawlData/wiki/Install-trawlData)
 
-Use `trawlData`
+Use
 
-Contribute to `trawlData`
+Contribute
 
