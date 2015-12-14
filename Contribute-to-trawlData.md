@@ -1,4 +1,4 @@
-#Contribute
+#Contribute to trawlData
 
 The easiest way to contribute to `trawlData` is to use it! 
 
