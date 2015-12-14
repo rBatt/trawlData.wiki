@@ -18,3 +18,5 @@ To reiterate, here are a few things to keep in mind when trying to contribute to
 This repository uses `git-lfs`. Git Large File Storage is a way to manage large binary files into a git workflow without taking up a ton of disk space (and it lets you put large files up to GitHub!).
 
 [Installing `git-lfs` is easy; see this link for instructions](https://git-lfs.github.com/).
+
+[See on the page on keeping Git and Git LFS Updated](https://github.com/rBatt/trawlData/wiki/Keeping-Git-and-Git-LFS-Updated) to see how to install, manage, and update these programs.
