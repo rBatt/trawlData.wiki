@@ -10,19 +10,21 @@ You will also need to download ([clone](https://www.atlassian.com/git/tutorials/
 *Note:* [`install_github` currently doesn't work with Git LFS](https://github.com/hadley/devtools/issues/889).  So you have to clone the repo to install.
 
 To install this repo, the easiest thing to do is to clone it, then then use `devtools:install()`:  
- - In terminal, type:  
+ * In terminal, type:  
  ```
 cd path/to/folder/to/hold/repo
 git clone https://github.com/rBatt/trawlData
  ```  
- - In R, type:  
-```{r}
+
+ * In R, type:
+ ```{r}
 library(devtools)
 setwd("path/to/folder/to/hold/repo/trawlData")
 devtools::install()
-```
- - There is currently a problem with using the latest version of data.table; thus, to install 1.9.4:  
- 
+ ```
+
+ * There is currently a problem with using the latest version of data.table; thus, to install 1.9.4:  
+
  ```{r}
  library(devtools)
  install_version("data.table", version="1.9.4")
