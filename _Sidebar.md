@@ -1,4 +1,4 @@
-Install trawlData
+[Install trawlData](https://github.com/rBatt/trawlData/wiki/Install-trawlData)
 
 Use trawlData
 
