@@ -1,4 +1,4 @@
-#Staying Current with Git and Git LFS
+#Keeping Git and Git LFS Updated
 
 I highly recommend keep software up to date, and one of the easiest ways to do this is to use a package manager of sorts. On a Mac, I use [Homebrew](http://brew.sh/).
 
