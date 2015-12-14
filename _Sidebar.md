@@ -4,7 +4,7 @@
 
 [Install](https://github.com/rBatt/trawlData/wiki/Install-trawlData)
 
-Use
+[Use](https://github.com/rBatt/trawlData/wiki/Use-trawlData)
 
 Contribute
 
