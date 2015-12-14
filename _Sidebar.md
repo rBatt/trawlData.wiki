@@ -6,7 +6,7 @@
 
 [Use](https://github.com/rBatt/trawlData/wiki/Use-trawlData)
 
-Contribute
+[Contribute](https://github.com/rBatt/trawlData/wiki/Contribute-to-trawlData)
 
 [Keeping Git & Git LFS Updated](https://github.com/rBatt/trawlData/wiki/Keeping-Git-and-Git-LFS-Updated)
 
