@@ -8,3 +8,5 @@
 
 Contribute
 
+[Keeping Git & Git LFS Updated](https://github.com/rBatt/trawlData/wiki/Keeping-Git-and-Git-LFS-Updated)
+
