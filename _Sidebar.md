@@ -10,5 +10,5 @@
 
 [Keeping Git & Git LFS Updated](https://github.com/rBatt/trawlData/wiki/Keeping-Git-and-Git-LFS-Updated)
 
-Package Organization and Workflow
+[Organization and Workflow](https://github.com/rBatt/trawlData/wiki/Organization-and-Workflow)
 
