@@ -4,4 +4,4 @@ This remake file is still a work in progress: it doesn't reproduce *everything*,
 
 Here's the visualization:
 
-![](https://rawgit.com/rBatt/trawlData/development/trawlData_diagram.svg)
+![](https://github.com/rBatt/trawlData/blob/development/trawlData_diagram.png?raw=true)
