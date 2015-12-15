@@ -1,5 +1,3 @@
-#Contribute to trawlData
-
 The easiest way to contribute to `trawlData` is to use it! 
 
 If you see problems, [create a new Issue on GitHub](https://github.com/rBatt/trawlData/issues/new). 
