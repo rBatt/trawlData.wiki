@@ -1,6 +1,6 @@
-#Install trawlData
+trawlData is an R package. To use it, you must first have R installed. 
 
-trawlData is an R package. To use it, you must first have R installed. Furthermore, you need to prepare your system for installing R packages from source.
+Furthermore, you need to prepare your system for installing R packages from source.
   1. Linux: everything you need should already be installed
   2. Mac OSX: Install [XCode](https://developer.apple.com/xcode/) (in AppStore)
   3. Windows: Install [RTools](https://cran.r-project.org/bin/windows/Rtools/); [here for example instructions](https://github.com/stan-dev/rstan/wiki/Install-Rtools-for-Windows)
