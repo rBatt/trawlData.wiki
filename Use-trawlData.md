@@ -49,17 +49,17 @@ my.goa <- read.trawl(reg="goa") # same as raw.goa
 
 # functions for cleaning raw data
 # a specific order for calling these functions!
-clean.names(my.goa) # note it affects my.goa directly!
-clean.format(my.goa)
-clean.columns(my.goa)
-my.goa <- clean.tax(my.goa) # only clean.__ function that doesn't change data.table in place!
-clean.trimRow(my.goa) # doesn't drop rows, just adds suggestive keep.row column
+clean.names(my.goa, reg="goa") # note it affects my.goa directly!
+clean.format(my.goa, reg="goa")
+clean.columns(my.goa, reg="goa")
+my.goa <- clean.tax(my.goa, reg="goa") # only clean.__ function that doesn't change data.table in place!
+clean.trimRow(my.goa, reg="goa") # doesn't drop rows, just adds suggestive keep.row column
 
 # somewhat confusingly, clean.trimCol actually
 # reduces information in your data set!
 # (it drops columns)
 skinny.goa <- copy(clean.goa)
-clean.trimCol(clean.goa)
+clean.trimCol(skinny.goa, reg="goa")
 
 # these functions are documented
 ?clean.trimCol # you will see the options for which columns to keep (or not)!
