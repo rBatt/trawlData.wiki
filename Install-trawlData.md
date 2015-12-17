@@ -20,7 +20,7 @@ git clone https://github.com/rBatt/trawlData
  ```{r}
 library(devtools)
 setwd("path/to/folder/to/hold/repo/trawlData")
-devtools::install()
+devtools::install(update_packages=FALSE)
  ```
 
  * There is currently a problem with using the latest version of data.table; thus, to install 1.9.4:  
