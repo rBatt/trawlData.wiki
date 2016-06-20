@@ -1,6 +1,6 @@
 Using `trawlData` is really simple. Just remember that the main point of the package is to have standardized data sets available to you, but to not limit what you can do with them. Thus, you can almost forget about all the functions, and just remember that 2 simple categories of data sets:  
- 1. __.raw
- 2. __.clean
+ 1. raw.__
+ 2. clean.__
 
 Where the `__` represents a region name. Regions include
 
