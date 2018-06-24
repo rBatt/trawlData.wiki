@@ -1,16 +1,16 @@
 I highly recommend keep software up to date, and one of the easiest ways to do this is to use a package manager of sorts. On a Mac, I use [Homebrew](http://brew.sh/).
 
 
-##**Install Homebrew**  
+## **Install Homebrew**  
  1. Make sure you have [Xcode](https://developer.apple.com/xcode/) downloaded. You can get it through the App Store.  
  2. In Terminal, enter the following: 
    - `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-##**Install Git LFS**  
+## **Install Git LFS**  
 Now that you have Homebrew installed, you can get `git-lfs` installed by entering the following into Terminal:  
  - `brew install git-lfs`
  
-##Update/ Intstall Git and Git LFS  
+## Update/ Intstall Git and Git LFS  
 Git LFS **requires Git v 1.8.2 or later**. To check your version of Git, type in Terminal `git version`. The following steps apply to Git LFS, too (replace occurrences of `git` with `git-lfs` for all calls to  `brew`). Type `git lfs version` to see the Git LFS version.
 
 
